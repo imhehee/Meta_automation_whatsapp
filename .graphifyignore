@@ -1,0 +1,9 @@
+# .graphifyignore
+public/
+assets/
+storage/
+*.jpg
+*.png
+*.svg
+*.mp4
+*.pdf
